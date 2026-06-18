@@ -1,0 +1,633 @@
+ResellerKey,Reseller,BusinessType,CountryRegion,total_revenue,total_profit,risk_tier
+697,Brakes and Gears,Value Added Reseller,United States,882273.53,67903.8,Star
+146,Latest Sports Equipment,Value Added Reseller,United States,725937.34,65329.05,Star
+496,Top Sports Supply,Warehouse,Canada,603312.16,65239.92,Star
+175,Registered Cycle Store,Warehouse,France,582454.82,61575.96,Star
+506,Great Bikes,Value Added Reseller,United States,704315.32,60536.52,Star
+546,Field Trip Store,Value Added Reseller,United States,676732.67,59131.76,Star
+236,Closeout Boutique,Warehouse,United States,537525.52,57462.79,Star
+309,The Gear Store,Value Added Reseller,United States,619466.12,55480.6,Star
+650,Permanent Finish Products,Warehouse,United States,578492.79,52552.71,Star
+245,Leather Seat Factory,Warehouse,Canada,473675.68,49567.7,Star
+502,Metropolitan Bicycle Supply,Warehouse,United Kingdom,482282.01,48228.1,Star
+312,Resale Services,Value Added Reseller,United States,492797.05,42985.27,Star
+475,Real Sporting Goods,Warehouse,United States,399826.38,42552.64,Star
+442,Original Bicycle Supply Company,Warehouse,Canada,416749.6,42147.05,Star
+254,Safe Cycles Shop,Warehouse,United States,378353.15,41374.36,Star
+676,Better Bike Shop,Value Added Reseller,United States,422901.03,38639.76,Star
+566,eCommerce Bikes,Warehouse,United States,446507.57,38156.57,Star
+490,Extraordinary Bike Works,Warehouse,United States,351590.54,37533.17,Star
+594,Casual Bicycle Store,Value Added Reseller,United States,357950.79,36952.01,Star
+385,Sturdy Toys,Value Added Reseller,United States,428125.63,36550.66,Star
+10,Rural Cycle Emporium,Value Added Reseller,Canada,361514.45,35513.31,Star
+18,Catalog Store,Warehouse,United States,373702.4,35492.22,Star
+119,Red Bicycle Company,Value Added Reseller,Canada,392706.78,35128.77,Star
+133,Commercial Sporting Goods,Warehouse,United States,268913.41,32991.98,Star
+233,Fashionable Department Stores,Warehouse,United States,287191.73,31611.55,Star
+414,Grand Discount Store,Warehouse,United States,292575.49,30991.7,Star
+345,Genial Bike Associates,Warehouse,United States,294524.04,30616.21,Star
+376,Commerce Bicycle Specialists,Value Added Reseller,United Kingdom,302590.08,29909.75,Star
+61,Many Bikes Store,Value Added Reseller,United States,289527.04,29691.54,Star
+125,Immediate Repair Shop,Value Added Reseller,United States,289036.55,29158.05,Star
+352,Twelfth Bike Store,Value Added Reseller,Canada,292812.77,28944.14,Star
+476,Noiseless Gear Company,Value Added Reseller,United States,294287.81,28008.36,Star
+623,Hardware Components,Warehouse,United States,409059.96,27980.75,Star
+642,Fitness Sport Boutique,Value Added Reseller,United States,259082.6,27612.88,Star
+278,Tread Industries,Warehouse,United States,433874.66,27414.78,Star
+435,Satin Finish Company,Warehouse,United States,278962.76,27380.86,Star
+21,Chic Department Stores,Warehouse,United States,257293.99,27366.98,Star
+355,Spare Parts Co.,Value Added Reseller,France,254180.49,26961.83,Star
+381,Bicycle Lines Distributors,Warehouse,United States,274945.45,26836.7,Star
+530,Valuable Bike Parts Company,Value Added Reseller,United States,249739.22,26772.16,Star
+43,Frugal Bike Shop,Value Added Reseller,United States,269108.15,25621.27,Star
+327,World of Bikes,Value Added Reseller,United States,246063.35,25575.47,Star
+437,Professional Cycle Store,Value Added Reseller,United States,248134.92,25413.82,Star
+149,Initial Bike Company,Value Added Reseller,United States,249107.53,25311.02,Star
+340,Nearby Cycle Shop,Value Added Reseller,United Kingdom,243427.92,24511.03,Star
+497,Valley Toy Store,Value Added Reseller,Canada,220371.2,23345.05,Star
+197,"Fabrikam Inc., West",Value Added Reseller,United States,218041.08,22724.49,Star
+685,Family Cycle Store,Value Added Reseller,Canada,220675.93,22379.94,Star
+118,Rapid Bikes,Warehouse,Canada,363878.39,21749.97,Star
+75,Paint Supply,Warehouse,United States,368568.44,20165.41,Star
+354,Serious Cycles,Warehouse,Canada,289958.34,20069.16,Star
+535,Spa and Exercise Outfitters,Warehouse,France,210248.93,19954.93,Star
+315,Juvenile Sports Equipment,Value Added Reseller,United States,212369.09,19462.54,Star
+346,Great Bicycle Supply,Value Added Reseller,United States,276531.45,17977.56,Star
+487,Bike Experts,Warehouse,United States,147819.57,17788.55,Star
+667,Traditional Department Stores,Value Added Reseller,United States,158416.44,17667.52,Star
+484,Downhill Bicycle Specialists,Warehouse,United Kingdom,141880.69,17311.85,Star
+422,Consolidated Sales,Specialty Bike Shop,United States,193782.95,16631.48,Star
+184,Go-cart and Bike Specialists,Warehouse,United States,138515.39,16608.89,Star
+396,Executive Gift Store,Warehouse,United States,146261.2,16606.25,Star
+196,Exhibition Showroom,Warehouse,United Kingdom,157298.42,16328.82,Star
+127,Front Sporting Goods,Warehouse,United States,130995.2,16258.13,Star
+653,Mercantile Outlet,Warehouse,Canada,144602.52,16089.87,Star
+187,Trailblazing Sports,Warehouse,United States,342469.84,15642.58,Low-Profit
+678,Vigorous Exercise Company,Warehouse,Canada,794909.73,15523.89,Low-Profit
+687,Functional Store South,Warehouse,Germany,154595.59,14877.34,Star
+401,Brightwork Company,Specialty Bike Shop,United States,184845.41,14683.07,Star
+63,Metro Bike Mart,Warehouse,United States,149513.9,14065.37,Star
+632,Ultimate Bicycle Company,Warehouse,France,148262.77,13981.4,Core
+252,Classic Cycle Store,Value Added Reseller,United States,131729.31,13743.91,Core
+542,Finer Parts Shop,Value Added Reseller,United States,140479.83,13441.2,Core
+109,Travel Sports,Value Added Reseller,United States,132410.22,13283.04,Core
+457,Retail Sporting Equipment,Warehouse,United States,114299.76,13149.13,Core
+494,Worthwhile Activity Store,Value Added Reseller,United States,130652.35,12743.59,Core
+585,Next-Door Bike Store,Value Added Reseller,United States,131762.71,12117.93,Core
+100,Up-To-Date Sports,Value Added Reseller,Canada,125849.34,12102.91,Core
+99,Unified Sports Company,Warehouse,United States,165860.13,12079.89,Core
+15,Budget Toy Store,Warehouse,Australia,116805.63,11942.84,Core
+17,Trusted Catalog Store,Specialty Bike Shop,United States,151404.66,11709.99,Core
+40,Journey Sporting Goods,Value Added Reseller,United States,175503.44,11380.01,Core
+145,Raw Materials Inc,Warehouse,United States,153310.37,11044.51,Core
+27,Sports Sales and Rental,Warehouse,United States,154348.66,10996.82,Core
+73,Outdoor Sports Supply,Value Added Reseller,United States,162319.14,10885.39,Core
+326,Year-Round Sports,Warehouse,United States,148658.95,10765.42,Core
+588,General Cycle Storehouse,Value Added Reseller,Canada,264731.15,10732.91,Low-Profit
+544,Valley Bicycle Specialists,Warehouse,United States,101947.2,10461.71,Core
+348,Bold Bike Accessories,Warehouse,United States,144825.43,10361.83,Core
+23,Bike World,Specialty Bike Shop,United States,87941.98,10127.11,Core
+176,Rodeway Bike Store,Value Added Reseller,Germany,102533.24,10096.46,Core
+397,Capable Sales and Service,Value Added Reseller,United States,148840.03,9991.73,Core
+469,Vast Bike Sales and Rental,Warehouse,United States,138840.68,9927.16,Core
+384,Sparkling Paint and Finishes,Warehouse,United States,140874.22,9632.21,Core
+88,Closest Bicycle Store,Value Added Reseller,United Kingdom,88667.28,8897.73,Core
+121,Metro Sports Equipment,Warehouse,France,82853.33,8753.61,Core
+289,Moderately-Priced Bikes Store,Specialty Bike Shop,United States,95321.33,7910.62,Core
+444,Finer Cycle Shop,Specialty Bike Shop,Canada,59368.24,7255.56,Core
+683,Oils and Fluids Warehouse,Specialty Bike Shop,United Kingdom,62396.43,7067.03,Core
+559,Some Discount Store,Specialty Bike Shop,United States,109074.54,6937.62,Core
+207,Lubricant and Grease Suppliers,Specialty Bike Shop,United States,53440.26,6736.93,Core
+586,One Bike Company,Specialty Bike Shop,Canada,57036.05,6575.37,Core
+65,Metro Manufacturing,Specialty Bike Shop,Canada,52306.07,6508.21,Core
+571,Community Department Stores,Specialty Bike Shop,France,53550.51,6261.99,Core
+485,Clamps & Brackets Co.,Value Added Reseller,United States,87271.19,5804.69,Core
+280,Standard Bikes,Specialty Bike Shop,Canada,49438.43,5749.12,Core
+183,This Area Sporting Goods,Specialty Bike Shop,United States,44573.58,5577.46,Core
+353,Two-Wheeled Transit Company,Specialty Bike Shop,Canada,66192.9,5414.77,Core
+613,Famous Bike Shop,Specialty Bike Shop,Canada,41981.38,5089.86,Core
+164,Suburban Cycle Shop,Value Added Reseller,United States,78543.32,5024.89,Core
+646,Yellow Bicycle Company,Specialty Bike Shop,United States,77468.45,4878.38,Core
+492,Basic Sports Equipment,Specialty Bike Shop,United States,58235.55,4759.13,Core
+380,First Department Stores,Specialty Bike Shop,United States,40287.05,4747.03,Core
+389,Sixth Bike Store,Specialty Bike Shop,Canada,61808.91,4737.27,Core
+293,Fashionable Bikes and Accessories,Warehouse,United States,397472.02,4383.74,Low-Profit
+29,Cross-Country Riding Supplies,Specialty Bike Shop,Canada,69150.18,4344.47,Core
+686,Finished Parts Shop,Specialty Bike Shop,France,35704.55,4051.36,Core
+247,Major Amusement Company,Specialty Bike Shop,France,28485.24,3835.36,Core
+425,Bikes for Kids and Adults,Specialty Bike Shop,Canada,29688.32,3643.72,Core
+265,Full Sports Supply,Specialty Bike Shop,France,28216.61,3565.55,Core
+335,Scratch-Resistant Finishes Company,Specialty Bike Shop,Canada,45769.44,3519.63,Core
+368,Elemental Sporting Goods,Specialty Bike Shop,United States,115943.17,3431.28,Low-Profit
+2,Progressive Sports,Specialty Bike Shop,United States,25204.31,3174.99,Core
+20,Central Discount Store,Specialty Bike Shop,United States,110629.49,3076.94,Low-Profit
+11,Sharp Bikes,Specialty Bike Shop,Canada,48761.76,3075.16,Core
+677,Tire Exchange,Specialty Bike Shop,Canada,18808.15,2941.96,Core
+680,Racing Tours,Specialty Bike Shop,France,20426.54,2830.17,Core
+144,Only Bikes and Accessories,Specialty Bike Shop,United States,42676.89,2680.21,Core
+695,Responsible Bike Dealers,Specialty Bike Shop,United States,20132.03,2596.07,Core
+98,Superlative Bikes,Specialty Bike Shop,United States,22110.44,2482.74,Core
+322,Tachometers and Accessories,Specialty Bike Shop,United Kingdom,20441.81,2413.83,Core
+130,Elite Bikes,Warehouse,United States,179994.3,2319.43,Low-Profit
+296,Extreme Toy Store,Warehouse,United States,20510.55,2166.71,Core
+578,The Bike Shop,Warehouse,United States,18521.21,2154.68,Core
+661,General Department Stores,Value Added Reseller,Canada,34338.26,2153.62,Core
+226,Leisure Activities,Specialty Bike Shop,Canada,19151.47,2134.36,Core
+513,Village Tours,Specialty Bike Shop,United States,14602.99,1997.06,Core
+250,Express Bike Services,Specialty Bike Shop,United Kingdom,13219.53,1992.03,Core
+652,Selected Distributors,Specialty Bike Shop,United States,17162.88,1927.43,Core
+272,Metro Cycle Shop,Warehouse,United States,206558.71,1896.54,Low-Profit
+395,Online Bike Sellers,Specialty Bike Shop,United States,17582.38,1770.67,Core
+504,Historic Bicycle Sales,Specialty Bike Shop,United States,26558.87,1703.27,Core
+583,Professional Containers and Packaging Co.,Specialty Bike Shop,United States,11739.76,1626.98,Core
+25,Coalition Bike Company,Value Added Reseller,United States,12319.29,1614.16,Core
+656,Impervious Paint Company,Specialty Bike Shop,France,12728.16,1502.02,Core
+141,Rental Gallery,Specialty Bike Shop,Australia,9601.6,1498.2,Core
+307,Riding Associates,Specialty Bike Shop,United States,10357.86,1379.5,Core
+310,Orange Bicycle Company,Specialty Bike Shop,United States,10030.0,1363.8,Core
+316,Low Price Cycles,Specialty Bike Shop,Canada,11277.05,1351.42,Core
+337,Recreation Toy Store,Value Added Reseller,France,11652.87,1315.56,Core
+369,Distinctive Cycles Sales & Service,Warehouse,United States,12306.54,1231.22,Core
+9,Tandem Bicycle Store,Warehouse,United States,12680.07,1203.99,Core
+570,Family's Favorite Bike Shop,Value Added Reseller,Canada,10237.73,1170.56,Core
+195,Inexpensive Parts Shop,Specialty Bike Shop,Australia,8690.75,1166.5,Core
+291,Grand Bicycle Stores,Value Added Reseller,United States,11099.67,1113.61,Core
+7,Associated Bikes,Value Added Reseller,United States,7780.34,1084.89,Core
+551,Vinyl and Plastic Goods Corporation,Warehouse,Canada,13470.99,1077.45,Core
+190,Racing Partners,Warehouse,Canada,8641.64,1021.39,Core
+543,Friendly Neighborhood Bikes,Specialty Bike Shop,United States,8094.53,988.63,Core
+172,Certified Sports Supply,Warehouse,Canada,13322.36,981.37,Core
+262,General Industries,Specialty Bike Shop,Canada,7856.52,940.34,Core
+323,Metro Bike Works,Warehouse,United States,8886.45,937.7,Core
+14,Bicycle Warehouse Inc.,Specialty Bike Shop,Germany,4795.19,930.79,Core
+325,All Cycle Shop,Specialty Bike Shop,United States,3028.45,918.41,Core
+378,Grown-up Bike Store,Warehouse,United States,17803.97,884.33,Low-Profit
+488,Bicycle Accessories and Kits,Value Added Reseller,United States,6587.38,819.61,Core
+359,Mechanical Sports Center,Specialty Bike Shop,United States,6020.08,797.74,Core
+673,Countryside Company,Value Added Reseller,United States,6947.52,794.75,Core
+562,Practical Bike Supply Company,Specialty Bike Shop,United States,10717.83,793.32,Core
+424,Bikes for Two,Value Added Reseller,Canada,6241.55,741.43,Core
+390,Plastic Parts Company,Warehouse,Canada,11138.69,741.38,Core
+151,Futuristic Bikes,Warehouse,United States,5555.67,709.58,Core
+300,Nice Bikes,Value Added Reseller,Canada,11035.81,704.09,Core
+596,Coho Sports,Warehouse,United States,8522.77,697.56,Core
+449,Bike Products and Accessories,Value Added Reseller,United States,4378.65,667.94,Core
+150,Fleet Bikes,Specialty Bike Shop,United States,6417.11,653.15,Core
+168,Economy Bikes Company,Specialty Bike Shop,United States,6221.05,629.93,Core
+237,Client Discount Store,Value Added Reseller,United States,22369.2,629.11,Low-Profit
+350,Mountain Emporium,Specialty Bike Shop,United States,6214.25,624.97,Core
+412,Leisure Clearing House,Value Added Reseller,United Kingdom,7047.58,612.01,Core
+473,Racing Toys,Value Added Reseller,United States,36215.34,601.02,Low-Profit
+217,City Manufacturing,Warehouse,United States,5575.2,589.37,Core
+379,Fad Outlet,Value Added Reseller,United States,13188.23,574.56,Low-Profit
+647,Solid Bike Parts,Warehouse,United States,101203.69,542.64,Low-Profit
+22,Travel Systems,Value Added Reseller,United States,21339.29,526.58,Low-Profit
+584,Qualified Sales and Repair Services,Warehouse,United States,137716.12,507.42,Low-Profit
+440,Hobby Store,Value Added Reseller,United States,3048.48,477.21,Core
+645,Superior Hardware Distributors,Value Added Reseller,United States,5229.19,475.7,Core
+665,Authentic Sales and Service,Specialty Bike Shop,United Kingdom,1618.28,460.13,Core
+651,Retread Tire Company,Value Added Reseller,United States,5751.62,448.37,Core
+94,Specialty Sports Store,Value Added Reseller,United States,3531.42,441.42,Core
+635,Sports Store,Warehouse,United Kingdom,4394.01,430.91,Core
+489,Cash & Carry Bikes,Specialty Bike Shop,United States,4008.83,423.49,Core
+432,Super Sports Store,Warehouse,United States,51803.08,410.6,Low-Profit
+612,General Associates,Value Added Reseller,United States,101000.32,401.21,Low-Profit
+148,Lots of Bikes Storehouse,Warehouse,United States,3385.35,400.97,Core
+287,Handy Bike Services,Warehouse,United States,9593.37,394.02,Low-Profit
+33,Global Sports Outlet,Warehouse,Australia,4038.02,381.6,Core
+137,Transportation Options,Value Added Reseller,Canada,3975.27,364.33,Core
+541,Nonskid Tire Company,Warehouse,United States,15590.31,356.84,Low-Profit
+268,Channel Outlet,Specialty Bike Shop,United Kingdom,1633.08,347.01,Core
+157,Ace Bicycle Supply,Warehouse,France,3749.11,345.1,Core
+115,Security Racks and Locks Wholesalers,Warehouse,United States,5085.41,330.61,Core
+349,Exercise Center,Value Added Reseller,United States,1625.25,319.57,Core
+636,Recreation Systems,Value Added Reseller,United States,2841.15,303.51,Core
+101,Urban Sports Emporium,Specialty Bike Shop,Canada,35248.14,303.33,Low-Profit
+568,Economy Center,Specialty Bike Shop,Canada,3464.17,302.94,Core
+225,Optimal Bikes,Value Added Reseller,United States,2254.75,296.64,Core
+472,Summer Sports Place,Warehouse,United States,2518.5,263.99,Core
+663,Capital Riding Supplies,Warehouse,Germany,5449.35,254.31,Low-Profit
+434,Road-Way Mart,Specialty Bike Shop,United States,2485.7,249.99,Core
+598,Black Bicycle Company,Specialty Bike Shop,United States,2472.31,248.64,Core
+288,Kickstand Sellers,Value Added Reseller,United States,973.64,248.12,Core
+342,Leather and Vinyl Manufacturing,Warehouse,United States,55710.82,234.59,Low-Profit
+39,Fitness Hotel,Warehouse,United States,7603.32,230.59,Low-Profit
+256,Rental Bikes,Specialty Bike Shop,United States,40581.18,228.89,Low-Profit
+128,Demand Distributors,Value Added Reseller,United States,3273.74,219.03,Core
+577,Synthetic Materials Manufacturing,Specialty Bike Shop,United States,2898.74,215.5,Core
+78,Preferred Bikes,Warehouse,United States,414076.4,212.7,Low-Profit
+57,Leading Sales & Repair,Warehouse,United States,146234.86,206.53,Low-Profit
+439,Regional Manufacturing,Warehouse,United States,1440.8,199.95,Core
+628,Executive Discount Store,Specialty Bike Shop,United States,2418.83,199.55,Core
+569,Designated Distributors,Warehouse,Canada,125381.07,195.93,Low-Profit
+411,Kids and Adults Cycle Shop,Warehouse,Australia,2130.75,190.83,Core
+30,Cycle Merchants,Warehouse,Canada,4869.64,187.28,Low-Profit
+417,Genuine Bike Shop,Warehouse,United States,43911.23,184.95,Low-Profit
+470,Wingtip Toys,Value Added Reseller,United States,1291.76,176.73,Core
+445,First Center,Warehouse,France,1559.65,172.5,Core
+93,Stationary Bikes and Stands,Warehouse,United States,61616.61,167.4,Low-Profit
+421,Fitness Cycling,Value Added Reseller,United States,1524.73,162.06,Core
+701,Future Bikes,Warehouse,Canada,5173.96,161.58,Low-Profit
+200,Basic Bike Company,Value Added Reseller,United States,13137.37,159.8,Low-Profit
+269,Curbside Universe,Warehouse,United States,16320.45,157.88,Low-Profit
+486,Convenient Bike Shop,Specialty Bike Shop,United States,32646.35,156.64,Low-Profit
+274,Active Systems,Specialty Bike Shop,United States,643.31,145.13,Core
+462,General Riding Supplies,Specialty Bike Shop,Canada,1399.78,132.13,Core
+609,Good Toys,Value Added Reseller,United States,2090.17,127.18,Core
+516,Seats and Saddles Company,Specialty Bike Shop,Canada,1229.46,123.65,Core
+36,Exotic Bikes,Warehouse,United States,70893.83,115.07,Low-Profit
+460,Price-Cutter Discount Bikes,Warehouse,Canada,64689.78,113.86,Low-Profit
+334,Retreat Inn,Value Added Reseller,Canada,8917.46,111.02,Low-Profit
+560,Major Sport Suppliers,Warehouse,United States,1146.23,109.28,Core
+49,Neighborhood Bicycle Storehouse,Value Added Reseller,France,345.57,108.96,Core
+156,Metal Processing Company,Specialty Bike Shop,Canada,58079.63,106.34,Low-Profit
+243,Recreation Supplies,Value Added Reseller,United States,1295.98,99.11,Core
+314,One-Piece Handle Bars,Warehouse,United States,722.59,98.75,Core
+111,Westside Cycle Store,Specialty Bike Shop,United States,2414.87,90.37,Low-Profit
+388,Road Way Sales and Rental,Value Added Reseller,Canada,758.94,89.57,Core
+114,Two Wheels Cycle Store,Specialty Bike Shop,United States,22340.77,85.85,Low-Profit
+229,Instant Cycle Store,Specialty Bike Shop,France,8075.38,84.83,Low-Profit
+423,Bike Rims Company,Warehouse,United States,76463.99,83.59,Low-Profit
+83,Requisite Part Supply,Specialty Bike Shop,Canada,36649.98,76.85,Low-Profit
+358,Mail Market,Value Added Reseller,United Kingdom,465.87,76.15,Core
+495,Tough and Reliable Parts,Specialty Bike Shop,United States,8537.44,74.95,Low-Profit
+468,Blue Bicycle Company,Specialty Bike Shop,United States,3922.28,74.46,Low-Profit
+406,The Commissary,Value Added Reseller,Canada,714.5,65.71,Core
+303,Seaside Bike Works,Value Added Reseller,Australia,3379.37,64.15,Low-Profit
+545,Finish and Sealant Products,Value Added Reseller,United States,5925.81,60.59,Low-Profit
+338,Rambling Tours,Specialty Bike Shop,Germany,228.57,59.42,Core
+574,Area Sheet Metal Supply,Specialty Bike Shop,United Kingdom,2446.35,57.17,Low-Profit
+532,The Showroom,Warehouse,Canada,2041.07,56.71,Low-Profit
+117,Pedals Warehouse,Specialty Bike Shop,United States,2845.73,55.25,Low-Profit
+50,Hometown Riding Supplies,Specialty Bike Shop,Germany,144.0,54.24,Core
+690,Active Cycling,Warehouse,United States,1805.45,52.24,Low-Profit
+228,Home Town Bike Store,Value Added Reseller,Canada,1707.02,48.31,Low-Profit
+524,Chain and Chain Tool Distributions,Value Added Reseller,United States,165.23,42.96,Core
+212,Enterprise Center,Value Added Reseller,Germany,6511.02,38.88,Low-Profit
+564,Imported and Domestic Cycles,Value Added Reseller,United States,149.03,38.75,Core
+525,Cycles and Scooters,Specialty Bike Shop,United States,15007.28,36.68,Low-Profit
+26,Stylish Department Stores,Specialty Bike Shop,United States,11250.27,34.95,Low-Profit
+654,Online Bike Warehouse,Value Added Reseller,Canada,667.83,34.57,Core
+58,Largest Bike Store,Value Added Reseller,United States,1938.92,34.52,Low-Profit
+478,Major Cycling,Warehouse,Canada,12056.24,34.44,Low-Profit
+19,Center Cycle Shop,Value Added Reseller,United States,249.54,30.85,Core
+106,West Side Mart,Value Added Reseller,United Kingdom,276.25,28.9,Core
+224,Pedal Systems Company,Warehouse,United States,1772.42,28.63,Low-Profit
+474,Retail Cycle Shop,Specialty Bike Shop,United States,91.16,28.48,Core
+238,A Great Bicycle Company,Specialty Bike Shop,United States,9055.29,27.29,Low-Profit
+6,Aerobic Exercise Company,Warehouse,United States,943.74,25.75,Low-Profit
+116,Retirement Activities Association,Value Added Reseller,United States,1060.11,24.75,Low-Profit
+69,Online Bike Catalog,Warehouse,Australia,1683.22,21.99,Low-Profit
+242,Spoke Manufacturers,Warehouse,United States,1615.2,21.76,Low-Profit
+386,Touring Services,Specialty Bike Shop,United States,12790.07,19.48,Low-Profit
+601,Transport Bikes,Specialty Bike Shop,United States,4031.26,19.23,Low-Profit
+674,Discount Tours,Specialty Bike Shop,United States,29224.33,19.15,Low-Profit
+370,Acceptable Sales & Service,Value Added Reseller,Canada,1258.38,18.93,Low-Profit
+219,Extras Sporting Goods,Value Added Reseller,United States,67.54,17.56,Core
+46,Gear-Shift Bikes Limited,Value Added Reseller,Canada,202.33,15.17,Core
+246,Large Bike Shop,Value Added Reseller,Canada,58.06,15.09,Core
+626,Retail Sporting Goods,Warehouse,United States,183.94,13.8,Core
+365,Distinctive Store,Specialty Bike Shop,United States,28783.51,13.78,Low-Profit
+382,Beneficial Exercises and Activities,Value Added Reseller,United States,1714.68,13.67,Low-Profit
+467,The Cycle Store,Value Added Reseller,United States,149.87,13.08,Core
+304,Essential Bike Works,Specialty Bike Shop,United Kingdom,21.56,8.11,Core
+580,Rural Sales and Service,Specialty Bike Shop,United States,5146.32,7.6,Low-Profit
+606,Little Bicycle Supply Shop,Value Added Reseller,United States,3560.92,7.06,Low-Profit
+74,Parcel Express Delivery Service,Specialty Bike Shop,United States,419.46,6.31,Low-Profit
+129,Discount Bicycle Specialists,Specialty Bike Shop,United States,419.46,6.31,Low-Profit
+456,Riding Excursions,Specialty Bike Shop,United States,419.46,6.31,Low-Profit
+459,Parts Shop,Specialty Bike Shop,United States,24.29,6.31,Core
+630,Eastside Parts Shop,Value Added Reseller,Canada,1586.58,5.89,Low-Profit
+318,First-Rate Outlet,Value Added Reseller,Canada,4537.65,5.84,Low-Profit
+165,Third Bike Store,Specialty Bike Shop,United States,16272.89,5.45,Low-Profit
+427,Atypical Bike Company,Value Added Reseller,France,381.19,2.27,Low-Profit
+285,Nearest Bike Store,Value Added Reseller,Australia,2207.15,2.22,Low-Profit
+136,Wholesale Parts,Warehouse,Canada,71252.79,1.43,Low-Profit
+211,Sports Products Store,Warehouse,France,1732.72,0.68,Low-Profit
+521,Mobile Outlet,Value Added Reseller,United States,1.37,0.51,Core
+339,Major Bicycle Store,Warehouse,Australia,200.05,0.2,Low-Profit
+617,Tubeless Tire Company,Warehouse,United Kingdom,200.05,0.2,Low-Profit
+96,More Bikes!,Warehouse,United States,7719.7,-1.55,Loss-Making
+692,Successful Sales Company,Specialty Bike Shop,United States,35084.51,-3.43,Loss-Making
+534,Recommended Bicycles,Specialty Bike Shop,Canada,1294.25,-3.61,Loss-Making
+575,Bicycle Outfitters,Warehouse,United States,182933.09,-3.83,Loss-Making
+511,Wheel Gallery,Warehouse,United States,19413.99,-5.49,Loss-Making
+215,Eleventh Bike Store,Value Added Reseller,United States,57.68,-5.77,Loss-Making
+162,Tire Company,Specialty Bike Shop,United States,13657.51,-7.89,Loss-Making
+637,Reliable Retail Center,Specialty Bike Shop,Canada,7111.09,-8.19,Loss-Making
+631,Tandem Sales and Service,Specialty Bike Shop,Canada,24970.51,-11.93,Loss-Making
+208,Professional Cyclists,Warehouse,Canada,21827.41,-14.23,Loss-Making
+603,Retail Toy Store,Value Added Reseller,United States,5291.42,-19.63,Loss-Making
+153,Widget Bicycle Specialists,Specialty Bike Shop,United States,323.99,-19.66,Loss-Making
+699,Sensational Discount Store,Warehouse,United States,323.99,-19.66,Loss-Making
+344,Fifth Bike Store,Specialty Bike Shop,United States,14237.0,-20.36,Loss-Making
+548,New Bikes Company,Warehouse,United States,5670.23,-21.7,Loss-Making
+696,Roadway Supplies,Warehouse,United States,1778.42,-22.72,Loss-Making
+31,Wheels Inc.,Value Added Reseller,France,2074.7,-23.5,Loss-Making
+67,Self-Contained Cycle Parts Company,Value Added Reseller,France,4132.53,-24.7,Loss-Making
+330,The New Bike Store,Warehouse,United States,5362.56,-25.18,Loss-Making
+271,Alternative Vehicles,Specialty Bike Shop,United States,9127.81,-32.05,Loss-Making
+625,Major Sporting Goods,Specialty Bike Shop,United States,939.58,-33.84,Loss-Making
+134,Budget Bike Company,Value Added Reseller,United States,1066.44,-35.15,Loss-Making
+471,Social Activities Club,Specialty Bike Shop,United States,8997.81,-35.34,Loss-Making
+633,Rustic Bike Store,Value Added Reseller,Germany,1508.44,-37.81,Loss-Making
+694,The Accessories Store,Value Added Reseller,United States,3520.15,-38.96,Loss-Making
+400,Local Sales and Rental,Value Added Reseller,United States,4182.89,-39.55,Loss-Making
+681,Showcase for Cycles,Warehouse,Germany,1029.19,-44.83,Loss-Making
+528,Alpine Ski House,Specialty Bike Shop,United States,11346.83,-47.15,Loss-Making
+503,Metropolitan Sales and Rental,Value Added Reseller,United States,5130.01,-52.63,Loss-Making
+659,Shipping Specialists,Specialty Bike Shop,United Kingdom,443.95,-53.67,Loss-Making
+443,Courteous Bicycle Specialists,Value Added Reseller,Canada,2118.24,-54.61,Loss-Making
+152,Distance Bikes,Value Added Reseller,United States,3611.22,-60.52,Loss-Making
+185,Weekend Bike Tours,Value Added Reseller,United States,1020.59,-61.92,Loss-Making
+198,Field Trip Inc,Specialty Bike Shop,United States,15075.47,-65.32,Loss-Making
+251,Endurance Bikes,Warehouse,United States,1893.49,-67.33,Loss-Making
+113,Trendy Department Stores,Value Added Reseller,United States,3791.08,-68.96,Loss-Making
+248,Good Bicycle Store,Warehouse,Germany,1538.17,-70.18,Loss-Making
+518,Regional Cycle Shop,Value Added Reseller,Germany,1525.38,-72.25,Loss-Making
+597,All Seasons Sports Supply,Value Added Reseller,United States,7436.28,-72.39,Loss-Making
+51,Ideal Components,Warehouse,Australia,2386.78,-78.52,Loss-Making
+275,Outdoor Sporting Goods,Warehouse,United States,10655.41,-78.64,Loss-Making
+590,Lustrous Paints and Components,Warehouse,Germany,1344.58,-81.58,Loss-Making
+28,Commuter Bicycle Store,Value Added Reseller,Canada,2999.3,-86.04,Loss-Making
+675,Bike Goods,Warehouse,United States,35847.34,-89.74,Loss-Making
+641,Extended Tours,Warehouse,United Kingdom,5615.55,-91.53,Loss-Making
+458,Simple Bike Parts,Value Added Reseller,United States,8288.76,-92.0,Loss-Making
+240,Wire Baskets and Parts,Value Added Reseller,United States,88310.89,-92.11,Loss-Making
+446,Fitness Toys,Value Added Reseller,Germany,4689.12,-103.35,Loss-Making
+561,Mountain Toy Store,Value Added Reseller,United States,7612.45,-106.81,Loss-Making
+122,Off-Price Bike Center,Value Added Reseller,Germany,1168.26,-126.25,Loss-Making
+387,Racing Association,Warehouse,United States,5090.46,-126.44,Loss-Making
+273,A Typical Bike Shop,Value Added Reseller,United States,83457.15,-133.11,Loss-Making
+37,Two Bike Shops,Value Added Reseller,United States,6037.69,-143.11,Loss-Making
+553,Accessories Network,Specialty Bike Shop,France,779.47,-143.41,Loss-Making
+107,Wholesale Bikes,Specialty Bike Shop,United States,41565.74,-145.62,Loss-Making
+510,World Bike Discount Store,Specialty Bike Shop,United States,4918.49,-147.87,Loss-Making
+398,Commendable Bikes,Specialty Bike Shop,United States,6962.34,-148.66,Loss-Making
+616,Eastward Bike Accessories,Specialty Bike Shop,Australia,1858.81,-150.62,Loss-Making
+639,Producer Goods Clearinghouse,Value Added Reseller,Germany,12795.38,-151.1,Loss-Making
+214,Exclusive Bicycle Mart,Warehouse,United Kingdom,4680.9,-151.87,Loss-Making
+555,Twin Cycles,Value Added Reseller,Australia,6001.36,-157.37,Loss-Making
+143,Modern Bike Store,Value Added Reseller,United States,94373.95,-164.96,Loss-Making
+483,Fitness Bike Accessories,Specialty Bike Shop,Australia,1859.62,-168.01,Loss-Making
+615,Fast Services,Value Added Reseller,Germany,6368.96,-174.31,Loss-Making
+70,Outdoor Aerobic Systems Company,Value Added Reseller,United Kingdom,3288.92,-181.92,Loss-Making
+321,Second Bike Shop,Value Added Reseller,Australia,3288.92,-181.92,Loss-Making
+276,Thrifty Parts and Sales,Value Added Reseller,United States,4300.57,-193.4,Loss-Making
+664,Eastside Cycle Shop,Value Added Reseller,Australia,2719.22,-194.33,Loss-Making
+679,Superb Sales and Repair,Value Added Reseller,Canada,88724.66,-219.45,Loss-Making
+1,A Bike Store,Value Added Reseller,United States,85177.04,-219.99,Loss-Making
+160,Vigorous Sports Store,Warehouse,United Kingdom,6324.64,-224.9,Loss-Making
+669,Racing Bike Outlet,Warehouse,United States,7643.95,-232.09,Loss-Making
+550,Remote Bicycle Specialists,Specialty Bike Shop,Canada,25068.36,-241.05,Loss-Making
+392,Primary Cycle Shop,Specialty Bike Shop,Germany,7963.89,-253.54,Loss-Making
+270,Active Transport Inc.,Value Added Reseller,United States,88245.81,-254.6,Loss-Making
+235,Certified Bicycle Supply,Specialty Bike Shop,United States,36946.88,-258.23,Loss-Making
+178,Rampart Amusement Company,Warehouse,United Kingdom,5229.91,-260.35,Loss-Making
+364,District Mall,Value Added Reseller,United States,87491.3,-261.1,Loss-Making
+135,Wonderful Bikes Inc.,Specialty Bike Shop,United States,47478.55,-261.55,Loss-Making
+161,Weekend Tours,Value Added Reseller,United States,90764.15,-268.28,Loss-Making
+557,Purchase Mart,Warehouse,United States,7781.92,-270.2,Loss-Making
+357,Quality Bike Sales,Warehouse,Australia,3404.13,-278.99,Loss-Making
+181,Family Entertainment Center,Warehouse,United States,4758.6,-279.26,Loss-Making
+549,Daring Rides,Value Added Reseller,United States,81838.55,-290.13,Loss-Making
+593,Expert Sports Store,Warehouse,United States,3053.52,-313.97,Loss-Making
+360,Novelty Bikes,Warehouse,United States,16173.76,-337.51,Loss-Making
+124,Nearby Sporting Goods,Warehouse,United Kingdom,7695.67,-345.75,Loss-Making
+222,Sample Bike Store,Value Added Reseller,United States,87201.28,-353.9,Loss-Making
+529,Big-Time Bike Store,Warehouse,United States,83292.08,-354.12,Loss-Making
+159,Uncompromising Quality Co,Specialty Bike Shop,Australia,11676.32,-363.23,Loss-Making
+572,Versatile Sporting Goods Company,Warehouse,Germany,8140.73,-406.14,Loss-Making
+126,Famous Bike Sales and Service,Specialty Bike Shop,United States,35180.22,-408.36,Loss-Making
+104,Very Best Sports Supply,Specialty Bike Shop,Germany,9518.04,-415.19,Loss-Making
+191,Non-Slip Pedal Company,Value Added Reseller,Canada,101871.14,-419.95,Loss-Making
+403,Affordable Sports Equipment,Value Added Reseller,United States,311445.75,-427.37,Loss-Making
+595,Cycle Clearance,Specialty Bike Shop,United States,8653.52,-434.89,Loss-Making
+587,Our Sporting Goods Store,Warehouse,Canada,12456.78,-450.74,Loss-Making
+253,Roving Sports,Specialty Bike Shop,United States,17320.15,-464.08,Loss-Making
+44,Games and Sport Supply Company,Specialty Bike Shop,United States,13709.29,-486.36,Loss-Making
+466,Central Bicycle Specialists,Warehouse,United Kingdom,1583.63,-520.51,Loss-Making
+554,Top of the Line Bikes,Warehouse,Germany,3563.08,-525.68,Loss-Making
+610,Fitness Department Stores,Specialty Bike Shop,United States,1411.18,-541.19,Loss-Making
+139,Steel Inc.,Warehouse,France,148709.25,-549.29,Loss-Making
+201,Unsurpassed Bikes,Specialty Bike Shop,United States,17649.29,-555.01,Loss-Making
+68,North Bike Company,Specialty Bike Shop,Germany,22094.35,-561.29,Loss-Making
+220,Best o' Bikes,Specialty Bike Shop,United States,18736.86,-563.39,Loss-Making
+77,Mechanical Products Ltd.,Specialty Bike Shop,United States,41335.79,-563.78,Loss-Making
+441,Leading Bike Distributors,Specialty Bike Shop,United States,21859.81,-647.48,Loss-Making
+171,Eighty Toy Stores,Specialty Bike Shop,United States,13974.71,-673.01,Loss-Making
+277,The Bicycle Accessories Company,Specialty Bike Shop,United States,29433.94,-703.45,Loss-Making
+38,Finer Mart,Specialty Bike Shop,United States,7409.2,-728.15,Loss-Making
+591,Fitness Discount Store,Value Added Reseller,Australia,3645.68,-738.48,Loss-Making
+649,Sports Products Store,Specialty Bike Shop,United States,42510.15,-739.03,Loss-Making
+313,Metropolitan Manufacturing,Specialty Bike Shop,United States,32116.11,-773.98,Loss-Making
+383,Vehicle Shop,Specialty Bike Shop,United States,12216.33,-795.27,Loss-Making
+284,Nearby Bike Mall,Warehouse,Germany,20195.35,-807.51,Loss-Making
+53,Incomparable Bicycle Store,Specialty Bike Shop,United States,19911.95,-809.7,Loss-Making
+91,Scooters and Bikes Store,Value Added Reseller,United States,193258.6,-825.04,Loss-Making
+622,Gift and Toy Store,Specialty Bike Shop,United States,49642.02,-826.88,Loss-Making
+66,Neighborhood Store,Warehouse,Canada,113206.16,-853.38,Loss-Making
+399,Big Cycle Mall,Warehouse,United States,12262.04,-856.31,Loss-Making
+210,Gasless Cycle Shop,Specialty Bike Shop,Canada,60027.8,-859.46,Loss-Making
+147,Local Hardware Factory,Specialty Bike Shop,United States,41816.38,-874.92,Loss-Making
+480,General Bike Corporation,Specialty Bike Shop,Canada,60710.25,-906.32,Loss-Making
+592,Cycling Goods,Specialty Bike Shop,United Kingdom,60997.8,-946.53,Loss-Making
+461,Active Life Toys,Value Added Reseller,Canada,200012.86,-948.17,Loss-Making
+102,National Manufacturing,Warehouse,Canada,153402.16,-960.63,Loss-Making
+493,Valley Bicycle Distributors,Warehouse,United States,28933.81,-963.87,Loss-Making
+372,Top Bike Market,Warehouse,Canada,4090.24,-991.1,Loss-Making
+604,Sellers of Cycles,Specialty Bike Shop,United States,19267.02,-1055.26,Loss-Making
+202,Two-Seater Bikes,Warehouse,United States,2509.61,-1056.01,Loss-Making
+305,Professional Sporting Goods,Warehouse,United States,4848.29,-1103.1,Loss-Making
+629,Efficient Cycling,Warehouse,Canada,12565.95,-1111.88,Loss-Making
+607,Maintenance and Repair for Bicycles,Specialty Bike Shop,United States,18963.38,-1150.6,Loss-Making
+112,Town Industries,Warehouse,United States,4854.48,-1153.37,Loss-Making
+351,Acclaimed Bicycle Company,Warehouse,United States,7079.93,-1162.06,Loss-Making
+45,Every Bike Shop,Warehouse,United States,223285.08,-1186.34,Loss-Making
+56,Latest Accessories Sales,Specialty Bike Shop,United States,16240.27,-1191.74,Loss-Making
+259,Highway Bike Shop,Specialty Bike Shop,United States,68636.84,-1214.97,Loss-Making
+643,Friendly Bike Shop,Specialty Bike Shop,United States,30564.47,-1217.84,Loss-Making
+438,Remarkable Bike Store,Specialty Bike Shop,United States,94973.23,-1225.35,Loss-Making
+286,Number One Bike Co.,Specialty Bike Shop,United Kingdom,44989.67,-1240.65,Loss-Making
+558,Retail Sales and Service,Value Added Reseller,United States,299600.37,-1331.58,Loss-Making
+80,Racks and Security Systems,Specialty Bike Shop,United States,10517.28,-1366.59,Loss-Making
+531,Sunny Place Bikes,Specialty Bike Shop,United States,83433.14,-1370.09,Loss-Making
+698,Western Bike Supplies,Specialty Bike Shop,United States,20168.71,-1396.31,Loss-Making
+407,Workout Emporium,Specialty Bike Shop,Canada,11932.48,-1413.96,Loss-Making
+216,Painters Bicycle Specialists,Specialty Bike Shop,United States,99674.35,-1419.64,Loss-Making
+404,Activity Center,Specialty Bike Shop,United States,42803.81,-1467.84,Loss-Making
+203,Separate Parts Corporation,Value Added Reseller,United States,287127.64,-1495.5,Loss-Making
+8,Exemplary Cycles,Specialty Bike Shop,United States,22522.76,-1551.63,Loss-Making
+92,Sports Commodities,Specialty Bike Shop,United States,46135.39,-1554.99,Loss-Making
+295,Engineered Bike Systems,Specialty Bike Shop,United States,20066.89,-1592.53,Loss-Making
+563,Systematic Sales,Warehouse,United States,28407.87,-1650.93,Loss-Making
+86,Bicycle Exporters,Specialty Bike Shop,Germany,31039.18,-1684.83,Loss-Making
+429,Unusual Bicycle Company,Warehouse,Australia,8978.65,-1768.05,Loss-Making
+431,Small Cycle Store,Specialty Bike Shop,United States,82995.0,-1771.71,Loss-Making
+527,Fun Times Club,Value Added Reseller,United States,268236.11,-1777.44,Loss-Making
+292,Grease and Oil Products Company,Specialty Bike Shop,United States,55198.48,-1787.22,Loss-Making
+512,Tiny Bike Boutique,Value Added Reseller,United States,194563.61,-1911.7,Loss-Making
+89,Riverside Company,Specialty Bike Shop,United States,32251.38,-1928.62,Loss-Making
+223,Paints and Solvents Company,Specialty Bike Shop,United States,48530.78,-1963.91,Loss-Making
+177,Plastic Products Manufacturers,Specialty Bike Shop,Australia,39462.61,-1976.58,Loss-Making
+47,Greater Bike Store,Specialty Bike Shop,Canada,93760.55,-2126.04,Loss-Making
+428,West Wind Distributors,Specialty Bike Shop,Germany,23677.15,-2135.03,Loss-Making
+84,Rewarding Activities Company,Warehouse,Canada,483321.95,-2152.66,Loss-Making
+477,Quitting Business Distributors,Specialty Bike Shop,United States,22238.93,-2169.75,Loss-Making
+232,Exceptional Cycle Services,Specialty Bike Shop,United Kingdom,23390.0,-2271.3,Loss-Making
+5,Metropolitan Sports Supply,Specialty Bike Shop,United States,77174.62,-2311.49,Loss-Making
+62,Manufacturers Inc,Specialty Bike Shop,United States,66335.33,-2324.84,Loss-Making
+241,Vale Riding Supplies,Specialty Bike Shop,United States,21909.33,-2367.15,Loss-Making
+283,Racing Supply Distributors,Specialty Bike Shop,France,39975.61,-2372.02,Loss-Making
+668,Official Parts Shop,Specialty Bike Shop,United States,85798.84,-2381.88,Loss-Making
+41,Distant Inn,Specialty Bike Shop,United States,60387.42,-2382.4,Loss-Making
+123,First Supplies,Specialty Bike Shop,Australia,31477.47,-2488.55,Loss-Making
+453,Unique Bikes,Specialty Bike Shop,United States,83441.47,-2496.96,Loss-Making
+662,Finer Sporting Goods,Specialty Bike Shop,France,34997.37,-2555.56,Loss-Making
+634,Sensible Sports,Specialty Bike Shop,Australia,27283.89,-2559.72,Loss-Making
+239,Bicycle Merchandise Warehouse,Warehouse,United States,356800.08,-2632.2,Loss-Making
+95,Rural Department Store,Specialty Bike Shop,United States,27516.62,-2637.61,Loss-Making
+648,Small Bike Shop,Value Added Reseller,United States,394162.83,-2649.47,Loss-Making
+377,Grand Sport Boutique,Specialty Bike Shop,United States,82356.1,-2676.23,Loss-Making
+640,Liquidation Sales,Specialty Bike Shop,Australia,52660.42,-2732.88,Loss-Making
+234,Eastside Sporting Goods,Value Added Reseller,United States,357938.73,-2768.15,Loss-Making
+186,Thrilling Bike Tours,Specialty Bike Shop,United States,43434.92,-2821.72,Loss-Making
+54,Larger Cycle Shop,Warehouse,United States,504532.33,-2943.27,Loss-Making
+519,List Price Catalog Company,Specialty Bike Shop,Australia,59933.39,-3148.91,Loss-Making
+299,Citywide Service and Repair,Warehouse,Canada,325978.66,-3179.58,Loss-Making
+138,South Bike Company,Specialty Bike Shop,Canada,62378.31,-3223.68,Loss-Making
+311,Principal Bike Company,Warehouse,United States,66874.8,-3227.72,Loss-Making
+218,Sure & Reliable Sporting Goods,Value Added Reseller,United States,387188.33,-3289.09,Loss-Making
+533,Tenth Bike Store,Value Added Reseller,Canada,458654.21,-3716.96,Loss-Making
+644,Convenient Sales and Service,Warehouse,United States,153405.37,-3784.94,Loss-Making
+120,Machines & Cycles Store,Specialty Bike Shop,Canada,47630.02,-3887.38,Loss-Making
+317,Finer Riding Supplies,Warehouse,Canada,290158.19,-3938.44,Loss-Making
+481,Getaway Inn,Warehouse,France,285339.97,-4047.36,Loss-Making
+301,Rural Mountain Bike Mart,Specialty Bike Shop,France,88730.12,-4111.25,Loss-Making
+410,Pedaling Components,Specialty Bike Shop,Germany,57153.1,-4122.93,Loss-Making
+522,Small Bike Accessories Shop,Specialty Bike Shop,United States,69544.33,-4284.61,Loss-Making
+3,Advanced Bike Components,Warehouse,United States,336451.79,-4294.08,Loss-Making
+582,Professional Sales and Service,Value Added Reseller,United States,80930.53,-4355.05,Loss-Making
+426,Custom Accessories Company,Warehouse,Canada,269547.01,-4359.8,Loss-Making
+682,Popular Bike Lines,Value Added Reseller,Australia,83316.69,-4435.2,Loss-Making
+55,Kickstands and Accessories Company,Value Added Reseller,United States,81033.26,-4654.89,Loss-Making
+540,Guaranteed Sales and Service,Specialty Bike Shop,United States,125173.96,-4803.22,Loss-Making
+319,Cycles Sales and Repair,Specialty Bike Shop,France,56007.27,-4819.67,Loss-Making
+464,Educational Services,Value Added Reseller,Germany,89435.17,-4855.52,Loss-Making
+221,Bike Dealers Association,Warehouse,United States,430609.03,-4900.61,Loss-Making
+624,First Cycle Store,Value Added Reseller,United States,110728.59,-4973.46,Loss-Making
+660,Exhilarating Cycles,Warehouse,United States,337856.68,-5002.12,Loss-Making
+249,Helpful Sales and Repair Service,Value Added Reseller,Australia,80621.85,-5050.59,Loss-Making
+700,Underglaze and Finish Company,Value Added Reseller,United States,120654.42,-5068.27,Loss-Making
+59,Locks Company,Specialty Bike Shop,United States,32780.83,-5116.84,Loss-Making
+282,Quick Parts and Service,Value Added Reseller,Canada,75698.84,-5130.15,Loss-Making
+579,Riders Company,Value Added Reseller,United States,489276.91,-5229.51,Loss-Making
+361,Fitness Supplies,Value Added Reseller,United States,114536.65,-5260.09,Loss-Making
+297,Blue-Ribbon Bike Company,Value Added Reseller,United States,82771.35,-5558.36,Loss-Making
+179,Fourth Bike Store,Value Added Reseller,United States,94346.23,-5636.4,Loss-Making
+691,Mountain Bike Store,Value Added Reseller,United States,108295.06,-5746.24,Loss-Making
+523,Futuristic Sport Distributors,Warehouse,United States,310485.08,-5779.22,Loss-Making
+479,General Supplies,Value Added Reseller,Canada,318252.19,-5808.17,Loss-Making
+264,Fasteners & Bolts Outlet,Value Added Reseller,Canada,100403.75,-5824.74,Loss-Making
+34,Cycles Wholesaler & Mfg.,Value Added Reseller,United Kingdom,104596.55,-5842.02,Loss-Making
+552,Consolidated Messenger,Value Added Reseller,Canada,128411.74,-5872.97,Loss-Making
+688,Bike Part Wholesalers,Value Added Reseller,Australia,76276.8,-5885.77,Loss-Making
+306,Work and Play Association,Value Added Reseller,United States,113945.77,-6024.53,Loss-Making
+509,Fun Toys and Bikes,Value Added Reseller,United States,68421.22,-6058.14,Loss-Making
+213,Fast Bike Works,Specialty Bike Shop,Australia,68910.76,-6092.6,Loss-Making
+498,Quick Delivery Service,Specialty Bike Shop,Canada,26307.85,-6106.64,Loss-Making
+257,Number 1 Supply,Warehouse,United States,316605.87,-6147.11,Loss-Making
+556,Variety Cycling,Specialty Bike Shop,United Kingdom,98487.43,-6216.87,Loss-Making
+173,Sundry Sporting Goods,Value Added Reseller,Canada,362336.24,-6386.64,Loss-Making
+608,Golf and Cycle Store,Warehouse,United States,603125.5,-6651.0,Loss-Making
+482,"Fabrikam Inc., East",Value Added Reseller,Germany,116552.57,-6686.51,Loss-Making
+408,Odometers and Accessories Company,Warehouse,Canada,167506.36,-6711.24,Loss-Making
+90,Sales and Supply Company,Warehouse,United States,382311.44,-6747.22,Loss-Making
+576,The Bike Mechanics,Value Added Reseller,United States,70703.43,-6862.18,Loss-Making
+267,Cycle Parts and Accessories,Value Added Reseller,Australia,87616.07,-6977.59,Loss-Making
+108,Wheelsets Storehouse,Warehouse,United States,222822.92,-6991.92,Loss-Making
+64,Metal Clearing House,Value Added Reseller,Canada,93905.88,-7059.72,Loss-Making
+81,Rally Day Mall,Warehouse,United States,336412.88,-7168.26,Loss-Making
+430,Uttermost Bike Shop,Value Added Reseller,United Kingdom,309815.05,-7243.2,Loss-Making
+418,Good Bike Shop,Value Added Reseller,United States,364410.47,-7266.0,Loss-Making
+666,Bike Boutique,Warehouse,United States,284875.18,-7337.88,Loss-Making
+48,Grand Industries,Warehouse,Canada,104508.82,-7361.95,Loss-Making
+12,Bikes and Motorbikes,Warehouse,Canada,253013.53,-7379.75,Loss-Making
+131,Eighth Bike Store,Value Added Reseller,United States,109111.41,-7453.27,Loss-Making
+391,Pretty Bikes and Toys,Value Added Reseller,France,132837.68,-7475.4,Loss-Making
+255,Swift Cycles,Value Added Reseller,United States,228419.26,-7493.0,Loss-Making
+627,Exchange Parts Inc.,Value Added Reseller,United States,82443.92,-7695.47,Loss-Making
+231,Helmets and Cycles,Value Added Reseller,Australia,118296.97,-7729.12,Loss-Making
+336,Primary Bike Distributors,Warehouse,Canada,279023.81,-8008.01,Loss-Making
+199,Authorized Bike Sales and Rental,Warehouse,United States,150221.55,-8027.03,Loss-Making
+206,New and Used Bicycles,Value Added Reseller,United States,395623.4,-8589.75,Loss-Making
+538,Prosperous Tours,Warehouse,United Kingdom,356804.25,-8870.29,Loss-Making
+684,Lease-a-Bike Shop,Warehouse,United States,394899.3,-8951.45,Loss-Making
+103,The Bike Outlet,Value Added Reseller,France,107807.05,-8979.87,Loss-Making
+539,Glossy Bikes,Value Added Reseller,United States,172411.7,-9075.24,Loss-Making
+618,Seventh Bike Store,Value Added Reseller,United States,402407.84,-9085.43,Loss-Making
+258,Quantity Discounts,Value Added Reseller,United States,338938.16,-9224.03,Loss-Making
+621,Running and Cycling Gear,Value Added Reseller,United States,164456.31,-9579.9,Loss-Making
+611,Front Runner Bikes,Warehouse,United States,131151.89,-9857.67,Loss-Making
+263,Farthest Bike Store,Warehouse,Canada,199020.59,-9990.33,Loss-Making
+52,Instruments and Parts Company,Value Added Reseller,United Kingdom,151377.85,-9999.89,Loss-Making
+343,Mail-Order Outlet,Value Added Reseller,United States,478258.69,-10032.53,Loss-Making
+163,Sports Merchandise,Warehouse,United States,108780.3,-10118.63,Loss-Making
+266,Excellent Bikes,Warehouse,Germany,189439.52,-10479.87,Loss-Making
+16,Bulk Discount Store,Value Added Reseller,United Kingdom,400253.07,-10544.53,Loss-Making
+672,Utilitarian Sporting Goods,Warehouse,United States,105379.61,-10584.56,Loss-Making
+142,Riding Cycles,Warehouse,United Kingdom,219163.4,-10753.9,Loss-Making
+110,Vintage Sport Boutique,Value Added Reseller,United States,216399.15,-10778.98,Loss-Making
+454,Sleek Bikes,Warehouse,United States,138536.16,-10815.22,Loss-Making
+573,Nationwide Supply,Value Added Reseller,Australia,166967.27,-10866.74,Loss-Making
+167,Farthermost Bike Shop,Value Added Reseller,United States,694143.12,-11017.06,Loss-Making
+155,Corner Bicycle Supply,Value Added Reseller,Canada,736865.3,-11093.67,Loss-Making
+279,Reliable Brake Systems,Value Added Reseller,United States,77140.97,-11424.32,Loss-Making
+602,Ultimate Bike Shop,Warehouse,United States,126488.09,-11793.6,Loss-Making
+567,Global Plaza,Value Added Reseller,United States,165149.92,-11970.78,Loss-Making
+451,Roadway Bike Emporium,Warehouse,United States,151449.03,-12509.23,Loss-Making
+605,Outstanding Cycles,Warehouse,United States,208154.96,-12637.09,Loss-Making
+581,Safe Toys,Warehouse,United States,137528.83,-12650.98,Loss-Making
+182,Another Bicycle Company,Value Added Reseller,United States,167361.35,-12735.08,Loss-Making
+393,Gears and Parts Company,Warehouse,Australia,148979.84,-12884.6,Loss-Making
+260,Industrial Supplies,Warehouse,United States,158389.1,-13393.43,Loss-Making
+331,Technical Parts Manufacturing,Value Added Reseller,United States,190905.82,-13450.79,Loss-Making
+363,Immense Manufacturing Company,Warehouse,United States,184153.16,-13491.44,Loss-Making
+491,Area Bike Accessories,Value Added Reseller,United States,380589.5,-13811.54,Loss-Making
+505,Honest Repair Service,Warehouse,United States,167613.83,-13842.19,Loss-Making
+180,Full-Service Bike Store,Specialty Bike Shop,United States,56395.3,-14260.88,Loss-Making
+499,Racing Sales and Service,Warehouse,France,359530.11,-14378.67,Loss-Making
+536,Next Door Cycles,Value Added Reseller,Germany,167611.3,-14476.05,Loss-Making
+170,Excellent Riding Supplies,Value Added Reseller,United States,773398.22,-14928.03,Loss-Making
+281,Petroleum Products Distributors,Warehouse,Canada,133081.69,-15299.93,Loss-Making
+308,Rugged Bikes,Warehouse,United States,155522.33,-15388.62,Loss-Making
+420,Extreme Riding Supplies,Warehouse,United States,139014.01,-15489.45,Loss-Making
+436,Sheet Metal Manufacturing,Value Added Reseller,United States,617857.2,-15888.65,Loss-Making
+79,Reasonable Bicycle Sales,Value Added Reseller,United States,572556.59,-15903.48,Loss-Making
+97,Mountain Bike Center,Value Added Reseller,United States,456879.99,-16838.62,Loss-Making
+24,Eastside Department Store,Warehouse,United States,577415.48,-17378.8,Loss-Making
+693,Stock Parts and Supplies,Warehouse,United States,183185.87,-17399.43,Loss-Making
+4,Modular Cycle Systems,Value Added Reseller,United States,586741.66,-17458.63,Loss-Making
+72,Outdoor Equipment Store,Warehouse,United States,665712.4,-17496.6,Loss-Making
+638,Metropolitan Equipment,Warehouse,France,648107.78,-17902.93,Loss-Making
+328,Totes & Baskets Company,Value Added Reseller,United States,817125.03,-18270.33,Loss-Making
+514,Retail Mall,Warehouse,Canada,803767.27,-18504.17,Loss-Making
+87,Rich Department Store,Warehouse,Australia,154664.79,-18636.93,Loss-Making
+614,Favorite Toy Distributor,Warehouse,France,288775.96,-18913.46,Loss-Making
+320,Amalgamated Parts Shop,Warehouse,Germany,203448.91,-18920.99,Loss-Making
+302,Best Cycle Store,Warehouse,Germany,278251.2,-19145.76,Loss-Making
+290,Friendly Bike Shop,Warehouse,United States,535373.67,-19439.49,Loss-Making
+448,Action Bicycle Specialists,Warehouse,United Kingdom,238160.41,-19609.53,Loss-Making
+366,Extended Bike Sales,Warehouse,United States,272181.68,-20490.68,Loss-Making
+230,Global Bike Retailers,Warehouse,Germany,343435.41,-20969.83,Loss-Making
+670,First Bike Store,Value Added Reseller,United States,712293.63,-21626.8,Loss-Making
+227,"Health Spa, Limited",Warehouse,Canada,735233.1,-21898.76,Loss-Making
+166,Fitness Toy Store,Warehouse,United States,731634.54,-22624.66,Loss-Making
+433,Thorough Parts and Repair Services,Value Added Reseller,United States,741360.41,-24138.5,Loss-Making
+169,Downtown Hotel,Warehouse,United States,254866.0,-26363.12,Loss-Making
+85,Roadway Bicycle Supply,Value Added Reseller,France,443704.07,-26942.21,Loss-Making
+520,Metro Metals Co.,Warehouse,United Kingdom,309837.11,-31882.07,Loss-Making
+154,Camping and Sports Store,Warehouse,Canada,263787.79,-32825.51,Loss-Making
+205,Rally Master Company Inc,Warehouse,United States,365530.07,-34931.22,Loss-Making
+193,Perfect Toys,Warehouse,France,401722.31,-36732.62,Loss-Making
+599,Westside Plaza,Warehouse,United States,553925.65,-54346.15,Loss-Making
